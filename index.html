@@ -1,0 +1,1010 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sahulat - Find Services Near You</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<!-- Navbar -->
+
+<header class="header">
+
+    <nav class="navbar">
+
+        <a href="#home" class="logo">
+            <img src="Assets/fl.png" alt="Sahulat Logo">
+            <small>YOUR EVERYDAY SERVICES, MADE EASY</small>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#providers">Providers</a></li>
+            <li><a href="#footer">Contact</a></li>
+        </ul>
+
+        <a href="#services" class="nav-btn">
+            Explore Services
+        </a>
+
+    </nav>
+
+</header>
+
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+
+    <!-- Background Slides -->
+    <div class="hero-slide slide-1"></div>
+    <div class="hero-slide slide-2"></div>
+    <div class="hero-slide slide-3"></div>
+
+    <!-- Dark Overlay -->
+    <div class="hero-overlay"></div>
+
+    <!-- Hero Content -->
+    <div class="hero-content">
+
+        <span class="hero-tag">
+            YOUR EVERYDAY SERVICES, MADE EASY
+        </span>
+
+        <h1>
+            Find Trusted Services
+            <span>Near You</span>
+        </h1>
+
+        <p>
+            From home repairs to healthcare and education,
+            find the right service providers in your area
+            with Sahulat.
+        </p>
+
+        <!-- Search Box -->
+        <div class="search-box">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+                type="text"
+                placeholder="What service are you looking for?"
+            >
+
+            <button type="button">Search</button>
+
+        </div>
+
+        <div class="hero-note">
+            <i class="fa-solid fa-circle-check"></i>
+            Discover services available in your area
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- Services Section -->
+
+    <section class="services" id="services">
+
+        <div class="section-heading">
+
+            <span>OUR SERVICES</span>
+
+            <h2>What Do You Need Today?</h2>
+
+            <p>
+                Explore our services and find the right help
+                for your everyday needs.
+            </p>
+
+        </div>
+
+
+        <div class="service-container">
+
+            <!-- Home Services -->
+
+            <div class="service-card">
+
+                <div class="service-icon home-icon">
+                    <i class="fa-solid fa-house"></i>
+                </div>
+
+                <h3>Home Services</h3>
+
+                <p>
+                    Find electricians, plumbers, cleaners
+                    and other home service professionals.
+                </p>
+
+                <a href="#">Explore Services
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+
+            <!-- Health -->
+
+            <div class="service-card">
+
+                <div class="service-icon health-icon">
+                    <i class="fa-solid fa-heart-pulse"></i>
+                </div>
+
+                <h3>Health</h3>
+
+                <p>
+                    Discover healthcare services,
+                    medical professionals and clinics.
+                </p>
+
+                <a href="#">Explore Services
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+
+            <!-- Bills & Top-ups -->
+
+            <div class="service-card">
+
+                <div class="service-icon bills-icon">
+                    <i class="fa-solid fa-wallet"></i>
+                </div>
+
+                <h3>Bills & Top-ups</h3>
+
+                <p>
+                    Find convenient solutions for
+                    bill payments and mobile top-ups.
+                </p>
+
+                <a href="#">Explore Services
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+
+            <!-- Education -->
+
+            <div class="service-card">
+
+                <div class="service-icon education-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+
+                <h3>Education</h3>
+
+                <p>
+                    Explore educational services,
+                    tutors and learning opportunities.
+                </p>
+
+                <a href="#">Explore Services
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+<!-- Provider Listing Section -->
+
+<section class="providers" id="providers">
+
+    <div class="section-heading">
+
+        <span>OUR PROFESSIONALS</span>
+
+        <h2>Find Trusted Service Providers</h2>
+
+        <p>
+            Connect with verified professionals and find
+            the right services for your everyday needs.
+        </p>
+
+    </div>
+
+    <!-- Provider Filters -->
+
+    <div class="provider-filters">
+
+        <div class="filter-group">
+
+            <label for="category-filter">Service Category</label>
+
+            <select id="category-filter">
+                <option value="all">All Categories</option>
+                <option value="Home Services">Home Services</option>
+                <option value="Health">Health</option>
+                <option value="Bills & Top-ups">Bills & Top-ups</option>
+                <option value="Education">Education</option>
+            </select>
+
+        </div>
+
+        <div class="filter-group">
+
+            <label for="area-filter">Select Area</label>
+
+            <select id="area-filter">
+                <option value="all">All Areas</option>
+                <option value="Gulshan-e-Iqbal">Gulshan-e-Iqbal</option>
+                <option value="DHA">DHA</option>
+                <option value="Clifton">Clifton</option>
+                <option value="North Nazimabad">North Nazimabad</option>
+                <option value="Gulistan-e-Johar">Gulistan-e-Johar</option>
+                <option value="Saddar">Saddar</option>
+            </select>
+
+        </div>
+
+    </div>
+
+
+    
+<!-- Provider Cards -->
+<div class="provider-container">
+
+    <!-- Provider 1 -->
+    <div class="provider-card" data-category="Home Services" data-area="Gulshan-e-Iqbal">
+
+        <div class="provider-top">
+            <div class="provider-avatar">AK</div>
+            <span class="verified-badge">
+                <i class="fa-solid fa-circle-check"></i>
+                Verified
+            </span>
+        </div>
+
+        <h3>Ahmed Khan</h3>
+        <span class="provider-service">Electrician</span>
+
+        <div class="provider-rating">
+            <i class="fa-solid fa-star"></i>
+            <strong>4.9</strong>
+            <span>(120 Reviews)</span>
+        </div>
+
+        <div class="provider-info">
+            <p><i class="fa-solid fa-location-dot"></i> Gulshan-e-Iqbal, Karachi</p>
+            <p><i class="fa-solid fa-briefcase"></i> 8 Years Experience</p>
+        </div>
+
+        <a href="#ahmed-profile" class="profile-btn">
+            View Profile
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+    </div>
+
+
+    <!-- Provider 2 -->
+    <div class="provider-card" data-category="Home Services" data-area="DHA">
+
+        <div class="provider-top">
+            <div class="provider-avatar blue-avatar">AR</div>
+            <span class="verified-badge">
+                <i class="fa-solid fa-circle-check"></i>
+                Verified
+            </span>
+        </div>
+
+        <h3>Ali Raza</h3>
+        <span class="provider-service">Plumber</span>
+
+        <div class="provider-rating">
+            <i class="fa-solid fa-star"></i>
+            <strong>4.8</strong>
+            <span>(95 Reviews)</span>
+        </div>
+
+        <div class="provider-info">
+            <p><i class="fa-solid fa-location-dot"></i> DHA, Karachi</p>
+            <p><i class="fa-solid fa-briefcase"></i> 6 Years Experience</p>
+        </div>
+
+        <a href="#ali-profile" class="profile-btn">
+            View Profile
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+    </div>
+
+
+    <!-- Provider 3 -->
+    <div class="provider-card" data-category="Home Services" data-area="North Nazimabad">
+
+        <div class="provider-top">
+            <div class="provider-avatar purple-avatar">US</div>
+            <span class="verified-badge">
+                <i class="fa-solid fa-circle-check"></i>
+                Verified
+            </span>
+        </div>
+
+        <h3>Usman Malik</h3>
+        <span class="provider-service">Home Cleaning</span>
+
+        <div class="provider-rating">
+            <i class="fa-solid fa-star"></i>
+            <strong>4.7</strong>
+            <span>(80 Reviews)</span>
+        </div>
+
+        <div class="provider-info">
+            <p><i class="fa-solid fa-location-dot"></i> North Nazimabad, Karachi</p>
+            <p><i class="fa-solid fa-briefcase"></i> 5 Years Experience</p>
+        </div>
+
+        <a href="#usman-profile" class="profile-btn">
+            View Profile
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+    </div>
+
+
+    <!-- Provider 4 -->
+    <div class="provider-card" data-category="Health" data-area="Clifton">
+
+        <div class="provider-top">
+            <div class="provider-avatar pink-avatar">SA</div>
+            <span class="verified-badge">
+                <i class="fa-solid fa-circle-check"></i>
+                Verified
+            </span>
+        </div>
+
+        <h3>Dr. Sara Ahmed</h3>
+        <span class="provider-service">Healthcare</span>
+
+        <div class="provider-rating">
+            <i class="fa-solid fa-star"></i>
+            <strong>4.9</strong>
+            <span>(150 Reviews)</span>
+        </div>
+
+        <div class="provider-info">
+            <p><i class="fa-solid fa-location-dot"></i> Clifton, Karachi</p>
+            <p><i class="fa-solid fa-briefcase"></i> 7 Years Experience</p>
+        </div>
+
+        <a href="#sara-profile" class="profile-btn">
+            View Profile
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+    </div>
+
+
+    <!-- Provider 5 -->
+    <div class="provider-card" data-category="Education" data-area="Gulistan-e-Johar">
+
+        <div class="provider-top">
+            <div class="provider-avatar orange-avatar">AS</div>
+            <span class="verified-badge">
+                <i class="fa-solid fa-circle-check"></i>
+                Verified
+            </span>
+        </div>
+
+        <h3>Ayesha Siddiqui</h3>
+        <span class="provider-service">Home Tutor</span>
+
+        <div class="provider-rating">
+            <i class="fa-solid fa-star"></i>
+            <strong>4.8</strong>
+            <span>(75 Reviews)</span>
+        </div>
+
+        <div class="provider-info">
+            <p><i class="fa-solid fa-location-dot"></i> Gulistan-e-Johar, Karachi</p>
+            <p><i class="fa-solid fa-briefcase"></i> 4 Years Experience</p>
+        </div>
+
+        <a href="#ayesha-profile" class="profile-btn">
+            View Profile
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+    </div>
+
+
+    <!-- Provider 6 -->
+    <div class="provider-card" data-category="Bills & Top-ups" data-area="Saddar">
+
+        <div class="provider-top">
+            <div class="provider-avatar">HA</div>
+            <span class="verified-badge">
+                <i class="fa-solid fa-circle-check"></i>
+                Verified
+            </span>
+        </div>
+
+        <h3>Hamza Ali</h3>
+        <span class="provider-service">Bills & Top-ups</span>
+
+        <div class="provider-rating">
+            <i class="fa-solid fa-star"></i>
+            <strong>4.6</strong>
+            <span>(60 Reviews)</span>
+        </div>
+
+        <div class="provider-info">
+            <p><i class="fa-solid fa-location-dot"></i> Saddar, Karachi</p>
+            <p><i class="fa-solid fa-briefcase"></i> 5 Years Experience</p>
+        </div>
+
+        <a href="#hamza-profile" class="profile-btn">
+            View Profile
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+    </div>
+
+</div>
+</section>
+
+
+
+<!-- Ali Raza Profile Modal -->
+<div class="profile-modal" id="ali-profile">
+    <div class="profile-content">
+
+        <a href="#" class="close-profile">
+            <i class="fa-solid fa-xmark"></i>
+        </a>
+
+        <div class="profile-header">
+            <div class="profile-avatar">AR</div>
+            <div class="profile-title">
+                <h2>Ali Raza</h2>
+                <span>Plumber</span>
+                <div class="profile-verified">
+                    <i class="fa-solid fa-circle-check"></i>
+                    Verified Provider
+                </div>
+            </div>
+        </div>
+
+        <div class="profile-details">
+            <h3>Provider Information</h3>
+
+            <div class="detail-item">
+                <i class="fa-solid fa-briefcase"></i>
+                <div><span>Experience</span><strong>6 Years</strong></div>
+            </div>
+
+            <div class="detail-item">
+                <i class="fa-solid fa-money-bill-wave"></i>
+                <div><span>Price Range</span><strong>PKR 1,000 - 4,000</strong></div>
+            </div>
+
+            <div class="detail-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <div><span>Areas Served</span><strong>DHA, Karachi</strong></div>
+            </div>
+        </div>
+
+        <a href="#booking" class="book-now-btn">
+            Book Now <i class="fa-solid fa-arrow-right"></i>
+        </a>
+    </div>
+</div>
+
+
+<!-- Usman Malik Profile Modal -->
+<div class="profile-modal" id="usman-profile">
+    <div class="profile-content">
+
+        <a href="#" class="close-profile"><i class="fa-solid fa-xmark"></i></a>
+
+        <div class="profile-header">
+            <div class="profile-avatar">US</div>
+            <div class="profile-title">
+                <h2>Usman Malik</h2>
+                <span>Home Cleaning</span>
+                <div class="profile-verified">
+                    <i class="fa-solid fa-circle-check"></i>
+                    Verified Provider
+                </div>
+            </div>
+        </div>
+
+        <div class="profile-details">
+            <h3>Provider Information</h3>
+
+            <div class="detail-item">
+                <i class="fa-solid fa-briefcase"></i>
+                <div><span>Experience</span><strong>5 Years</strong></div>
+            </div>
+
+            <div class="detail-item">
+                <i class="fa-solid fa-money-bill-wave"></i>
+                <div><span>Price Range</span><strong>PKR 2,000 - 6,000</strong></div>
+            </div>
+
+            <div class="detail-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <div><span>Areas Served</span><strong>North Nazimabad, Karachi</strong></div>
+            </div>
+        </div>
+
+        <a href="#booking" class="book-now-btn">
+            Book Now <i class="fa-solid fa-arrow-right"></i>
+        </a>
+    </div>
+</div>
+
+
+<!-- Dr. Sara Ahmed Profile Modal -->
+<div class="profile-modal" id="sara-profile">
+    <div class="profile-content">
+
+        <a href="#" class="close-profile"><i class="fa-solid fa-xmark"></i></a>
+
+        <div class="profile-header">
+            <div class="profile-avatar">SA</div>
+            <div class="profile-title">
+                <h2>Dr. Sara Ahmed</h2>
+                <span>Healthcare</span>
+                <div class="profile-verified">
+                    <i class="fa-solid fa-circle-check"></i>
+                    Verified Provider
+                </div>
+            </div>
+        </div>
+
+        <div class="profile-details">
+            <h3>Provider Information</h3>
+
+            <div class="detail-item">
+                <i class="fa-solid fa-briefcase"></i>
+                <div><span>Experience</span><strong>7 Years</strong></div>
+            </div>
+
+            <div class="detail-item">
+                <i class="fa-solid fa-money-bill-wave"></i>
+                <div><span>Price Range</span><strong>PKR 1,500 - 5,000</strong></div>
+            </div>
+
+            <div class="detail-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <div><span>Areas Served</span><strong>Clifton, Karachi</strong></div>
+            </div>
+        </div>
+
+        <a href="#booking" class="book-now-btn">
+            Book Now <i class="fa-solid fa-arrow-right"></i>
+        </a>
+    </div>
+</div>
+
+
+<!-- Ayesha Siddiqui Profile Modal -->
+<div class="profile-modal" id="ayesha-profile">
+    <div class="profile-content">
+
+        <a href="#" class="close-profile"><i class="fa-solid fa-xmark"></i></a>
+
+        <div class="profile-header">
+            <div class="profile-avatar">AS</div>
+            <div class="profile-title">
+                <h2>Ayesha Siddiqui</h2>
+                <span>Home Tutor</span>
+                <div class="profile-verified">
+                    <i class="fa-solid fa-circle-check"></i>
+                    Verified Provider
+                </div>
+            </div>
+        </div>
+
+        <div class="profile-details">
+            <h3>Provider Information</h3>
+
+            <div class="detail-item">
+                <i class="fa-solid fa-briefcase"></i>
+                <div><span>Experience</span><strong>4 Years</strong></div>
+            </div>
+
+            <div class="detail-item">
+                <i class="fa-solid fa-money-bill-wave"></i>
+                <div><span>Price Range</span><strong>PKR 3,000 - 8,000</strong></div>
+            </div>
+
+            <div class="detail-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <div><span>Areas Served</span><strong>Gulistan-e-Johar, Karachi</strong></div>
+            </div>
+        </div>
+
+        <a href="#booking" class="book-now-btn">
+            Book Now <i class="fa-solid fa-arrow-right"></i>
+        </a>
+    </div>
+</div>
+
+
+<!-- Hamza Ali Profile Modal -->
+<div class="profile-modal" id="hamza-profile">
+    <div class="profile-content">
+
+        <a href="#" class="close-profile"><i class="fa-solid fa-xmark"></i></a>
+
+        <div class="profile-header">
+            <div class="profile-avatar">HA</div>
+            <div class="profile-title">
+                <h2>Hamza Ali</h2>
+                <span>Bills & Top-ups</span>
+                <div class="profile-verified">
+                    <i class="fa-solid fa-circle-check"></i>
+                    Verified Provider
+                </div>
+            </div>
+        </div>
+
+        <div class="profile-details">
+            <h3>Provider Information</h3>
+
+            <div class="detail-item">
+                <i class="fa-solid fa-briefcase"></i>
+                <div><span>Experience</span><strong>5 Years</strong></div>
+            </div>
+
+            <div class="detail-item">
+                <i class="fa-solid fa-money-bill-wave"></i>
+                <div><span>Price Range</span><strong>PKR 500 - 2,000</strong></div>
+            </div>
+
+            <div class="detail-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <div><span>Areas Served</span><strong>Saddar, Karachi</strong></div>
+            </div>
+        </div>
+
+        <a href="#booking" class="book-now-btn">
+            Book Now <i class="fa-solid fa-arrow-right"></i>
+        </a>
+    </div>
+</div>
+
+
+
+<!-- Booking Form Section -->
+<section class="booking-section" id="booking">
+
+    <div class="booking-heading">
+
+        <span>BOOK A SERVICE</span>
+
+        <h2>Book Your Service</h2>
+
+        <p>
+            Fill in your details to book a trusted service provider.
+        </p>
+
+    </div>
+
+    <div class="booking-container">
+
+        <form class="booking-form">
+
+            <!-- Name -->
+            <div class="form-group">
+                <label for="customer-name">Full Name</label>
+                <input
+                    type="text"
+                    id="customer-name"
+                    placeholder="Enter your full name"
+                    required
+                >
+            </div>
+
+            <!-- Phone -->
+            <div class="form-group">
+                <label for="customer-phone">Phone Number</label>
+                <input
+                    type="tel"
+                    id="customer-phone"
+                    placeholder="03XX XXXXXXX"
+                    required
+                >
+            </div>
+
+            <!-- Area -->
+            <div class="form-group">
+                <label for="customer-area">Your Area</label>
+                <input
+                    type="text"
+                    id="customer-area"
+                    placeholder="Enter your area"
+                    required
+                >
+            </div>
+
+            <!-- Date -->
+            <div class="form-group">
+                <label for="booking-date">Booking Date</label>
+                <input
+                    type="date"
+                    id="booking-date"
+                    required
+                >
+            </div>
+
+            <!-- Time Slot -->
+            <div class="form-group">
+                <label for="time-slot">Preferred Time Slot</label>
+
+                <select id="time-slot" required>
+                    <option value="" disabled selected>
+                        Select a time slot
+                    </option>
+                    <option>09:00 AM - 12:00 PM</option>
+                    <option>12:00 PM - 03:00 PM</option>
+                    <option>03:00 PM - 06:00 PM</option>
+                    <option>06:00 PM - 09:00 PM</option>
+                </select>
+            </div>
+
+            <!-- Notes -->
+            <div class="form-group">
+                <label for="booking-notes">Additional Notes</label>
+                <textarea
+                    id="booking-notes"
+                    placeholder="Describe your service requirements..."
+                    required
+                ></textarea>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" class="booking-submit">
+                Confirm Booking
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+
+<!-- My Bookings Section -->
+
+<section class="my-bookings" id="my-bookings">
+
+    <div class="bookings-heading">
+        <span>BOOKING MANAGEMENT</span>
+        <h2>My Bookings</h2>
+        <p>Manage and track all your service bookings in one place.</p>
+    </div>
+
+    <div class="bookings-dashboard">
+
+        <!-- Booking Status Cards -->
+
+        <div class="booking-stats">
+
+            
+<div class="stat-card pending-stat">
+    <div class="stat-icon">
+        <i class="fa-regular fa-clock"></i>
+    </div>
+    <div>
+        <p>Pending</p>
+        <span>Awaiting confirmation</span>
+    </div>
+</div>
+
+
+    <!-- Confirmed -->
+<div class="stat-card confirmed-stat">
+    <div class="stat-icon">
+        <i class="fa-solid fa-circle-check"></i>
+    </div>
+    <div>
+        <p>Confirmed</p>
+        <span>Booking approved</span>
+    </div>
+</div>
+
+           <!-- Completed -->
+<div class="stat-card completed-stat">
+    <div class="stat-icon">
+        <i class="fa-solid fa-check-double"></i>
+    </div>
+    <div>
+        <p>Completed</p>
+        <span>Service successfully finished</span>
+    </div>
+</div>
+
+            <div class="stat-card cancelled-stat">
+                <div class="stat-icon">
+                    <i class="fa-solid fa-ban"></i>
+                </div>
+                <div>
+                    <h3>0</h3>
+                    <p>Cancelled</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Booking List -->
+
+        <div class="booking-list">
+
+            <div class="booking-list-header">
+                <div>
+                    <h3>Recent Bookings</h3>
+                    <p>Your latest service requests</p>
+                </div>
+
+                <span class="total-bookings">0 Bookings</span>
+            </div>
+
+            <!-- Empty State -->
+
+            <div class="empty-bookings">
+
+                <div class="empty-icon">
+                    <i class="fa-solid fa-calendar-check"></i>
+                </div>
+
+                <h3>No Bookings Yet</h3>
+
+                <p>
+                    You haven't made any bookings yet.
+                    Your service requests will appear here.
+                </p>
+
+                <a href="#booking" class="browse-services-btn">
+                    Book a Service
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+   
+<!-- Footer Section -->
+
+<footer class="footer" id="footer">
+
+    <div class="footer-container">
+
+        <!-- Brand Info -->
+
+        <div class="footer-about">
+
+            <a href="#home" class="footer-logo">
+                <img src="Assets/fl.png" alt="Sahulat Logo">
+                   <small>YOUR EVERYDAY SERVICES, MADE EASY</small>
+            </a>
+
+            <p>
+                Find trusted local service providers near you.
+                Making everyday services simple, accessible and reliable.
+            </p>
+
+            <div class="footer-socials">
+                <a href="#" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="#" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="#" aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+            </div>
+
+        </div>
+
+        <!-- Quick Links -->
+
+        <div class="footer-links">
+
+            <h3>Quick Links</h3>
+
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#providers">Find Providers</a>
+            <a href="#booking">Book a Service</a>
+            <a href="#my-bookings">My Bookings</a>
+
+        </div>
+
+        <!-- Our Services -->
+
+        <div class="footer-links">
+
+            <h3>Our Services</h3>
+
+            <a href="#services">Home Services</a>
+            <a href="#services">Healthcare</a>
+            <a href="#services">Education</a>
+            <a href="#services">Bills & Top-ups</a>
+
+        </div>
+
+        <!-- Contact Info -->
+
+        <div class="footer-contact">
+
+            <h3>Contact Us</h3>
+
+            <p>
+                <i class="fa-solid fa-location-dot"></i>
+                Karachi, Pakistan
+            </p>
+
+            <p>
+                <i class="fa-solid fa-envelope"></i>
+                support@sahulat.com
+            </p>
+
+            <p>
+                <i class="fa-solid fa-phone"></i>
+                +92 300 1234567
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- Footer Bottom -->
+
+    <div class="footer-bottom">
+
+        <p>© 2026 Sahulat. All Rights Reserved.</p>
+
+        <a href="#home">
+            Back to Top
+            <i class="fa-solid fa-arrow-up"></i>
+        </a>
+
+    </div>
+
+</footer>
+</body>
+</html>
